@@ -1,6 +1,6 @@
-# SAHAS
+# 🤝 SAHAS
 
-### Data-informed analysis for preventing human trafficking in India
+### 📊 Data-informed analysis for preventing human trafficking in India
 
 SAHAS is a research-oriented web application that brings together Indian
 crime, trafficking, poverty, literacy, employment, and demographic data in one
@@ -13,7 +13,7 @@ could be focused.
 > returns mock values until a trained model and reproducible preprocessing
 > pipeline are connected.
 
-## What is included
+## ✨ What is included
 
 | Area | Current capability |
 | --- | --- |
@@ -26,7 +26,7 @@ could be focused.
 | Flask API | Health, prediction, state list, dashboard, export, and contact endpoints |
 | Theme support | Light, dark, and system themes with responsive navigation |
 
-## Current implementation status
+## ⚙️ Current implementation status
 
 ### Working
 
@@ -57,7 +57,7 @@ could be focused.
 - Data source attribution, column definitions, and licensing should be
   completed before treating the datasets as a published research product.
 
-## Architecture
+## 🏗️ Architecture
 
 ```text
 Browser
@@ -77,7 +77,7 @@ The frontend is the main user-facing application. The Flask backend is a
 separate prototype service on port `5000`; it is not automatically started by
 Next.js.
 
-## Repository structure
+## 📂 Repository structure
 
 ```text
 app/                    Next.js routes and pages
@@ -94,14 +94,14 @@ styles/                 Additional styles
 *.csv                   Project datasets
 ```
 
-## Prerequisites
+## 📋 Prerequisites
 
 - Node.js 18.18 or newer
 - npm
 - Python 3.9 or newer for the Flask service
 - MongoDB, only if you want contact submissions persisted
 
-## Run the frontend
+## ▶️ Run the frontend
 
 ```bash
 npm install
@@ -117,7 +117,7 @@ npm run build
 npm start
 ```
 
-## Run the Flask backend
+## 🧪 Run the Flask backend
 
 Create and activate a Python environment, then install the backend
 dependencies:
@@ -148,7 +148,7 @@ POST /api/data/export
 POST /api/contact-submit
 ```
 
-## Environment variables
+## 🔐 Environment variables
 
 Create `.env.local` for Next.js and/or `.env` for Flask. Do not commit either
 file.
@@ -179,7 +179,7 @@ Before using the data for research or operational decisions, document the
 source URL, collection date, license, units, missing-value policy, and
 state/year join strategy for every file.
 
-## Roadmap
+## 🗺️ Roadmap
 
 ### Priority 1 — make the model real and reproducible
 
@@ -213,7 +213,7 @@ state/year join strategy for every file.
    operational workflows.
 6. Add CI for linting, type-checking, tests, and reproducible builds.
 
-## Responsible-use principles
+## 🛡️ Responsible-use principles
 
 - Use aggregated, non-identifying data wherever possible.
 - Treat predictions as signals for further investigation, never as proof.
@@ -232,7 +232,7 @@ and every dataset.
 Built by the SAHAS team as a research and social-impact project.
 
 
-## Research publication
+## 📚 Research publication
 
 The research associated with SAHAS was published as a Springer book chapter:
 
@@ -241,7 +241,7 @@ The research associated with SAHAS was published as a Springer book chapter:
 
 - [Read the published chapter (DOI)](https://doi.org/10.1007/978-3-032-28616-1_32)
 
-## Explore the included datasets
+## 📁 Explore the included datasets
 
 - [Human trafficking data (2014–2018)](https://github.com/adharika4/SAHAS/blob/main/trafficking_2014-2018.csv)
 - [Crime against women data (2011–2021)](https://github.com/adharika4/SAHAS/blob/main/crime_against_women_2011_-_2021.csv)
