@@ -230,3 +230,22 @@ and every dataset.
 ## Contributors
 
 Built by the SAHAS team as a research and social-impact project.
+
+
+## Research publication
+
+The research associated with SAHAS was published as a Springer book chapter:
+
+**“Sahas”—A Novel Approach for Predicting and Preventing Human Trafficking in India**  
+*Data Processing and Networking*, Lecture Notes in Networks and Systems, Springer Nature, 2026, pp. 401–412.
+
+- [Read the published chapter (DOI)](https://doi.org/10.1007/978-3-032-28616-1_32)
+
+## Explore the included datasets
+
+- [Human trafficking data (2014–2018)](https://github.com/adharika4/SAHAS/blob/main/trafficking_2014-2018.csv)
+- [Crime against women data (2011–2021)](https://github.com/adharika4/SAHAS/blob/main/crime_against_women_2011_-_2021.csv)
+- [Poverty indicators](https://github.com/adharika4/SAHAS/blob/main/poverty_last_7_years.csv)
+- [Main factors dataset](https://github.com/adharika4/SAHAS/blob/main/main_factors.csv)
+
+**Implementation note:** The published research and this web-application repository are related but not identical deliverables. As documented above, the current web application's prediction endpoint still returns mock values; it should not be presented as a live, trained prediction service.
